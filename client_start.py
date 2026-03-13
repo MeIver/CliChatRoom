@@ -1,5 +1,5 @@
-from client.client import Client
+from client.gui_client import main
 
 
-client = Client()
-client.start()
+if __name__ == '__main__':
+    main()
